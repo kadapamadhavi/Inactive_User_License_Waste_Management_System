@@ -1,4 +1,4 @@
-Salesforce License Management & Inactive License Waste Monitoring
+Inactive User License Waste Management System
 
 Project Overview
 
